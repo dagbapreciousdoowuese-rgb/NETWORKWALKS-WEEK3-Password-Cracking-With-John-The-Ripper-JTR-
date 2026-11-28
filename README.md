@@ -74,6 +74,12 @@ Here are some important things They cover:
 - Password recovery process.
 - Successful PDF access.
 
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/a310e0ea-e020-4c46-8966-d243cdfaa728" />
+
+
+
+
 ## Key Learning Outcomes
 
 Through this project, I gained practical experience with:
