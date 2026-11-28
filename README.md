@@ -2,7 +2,6 @@
 A password recovery lab using John the Ripper (JTR) and Johnny GUI to show PDF hash extraction and password security testing.
 
 
-
 ## Project Overview
 
 This project was completed as part of the Networkwalks Week 3 Cybersecurity and Ethical Hacking practical training. It focused on using John the Ripper (JTR) and its graphical interface, Johnny, to recover the password of a password-protected PDF file. The project provided practical exposure to password recovery, hash extraction, and the importance of password security.
@@ -18,6 +17,7 @@ This project was completed as part of the Networkwalks Week 3 Cybersecurity and 
 - Perform a password recovery attack.
 - Verify the recovered password by opening the protected PDF.
 
+
 ## Tools and Technologies Used
 
 - **John the Ripper (JTR):** Password security auditing and recovery tool.
@@ -25,6 +25,7 @@ This project was completed as part of the Networkwalks Week 3 Cybersecurity and 
 - **Online Hash Extractor:** Used to extract the PDF hash.
 - **Notepad:** Used to save the extracted hash as a text file.
 - **Windows 11:** Operating system used for the practical exercise.
+
 
 ## Practical Implementation
 
@@ -60,6 +61,7 @@ Selected Start New Attack in Johnny and allowed John the Ripper to process the h
 
 Used the recovered password to open the protected PDF file successfully.
 
+
 ## Screenshots and Evidence
 
 Screenshots documenting the practical implementation are available in the `Screenshots` folder.
@@ -92,6 +94,7 @@ Here are some important things They cover:
 <img width="1426" height="732" alt="image" src="https://github.com/user-attachments/assets/e83523fe-4d48-4cc7-888a-dffbbee77a5e" />
 
 
+
 ## Key Learning Outcomes
 
 Through this project, I gained practical experience with:
@@ -105,6 +108,7 @@ Through this project, I gained practical experience with:
 
 I also learnt the importance of using strong and unique passwords to protect sensitive files.
 
+
 ## Conclusion
 
 This project provided practical exposure to password recovery using John the Ripper and Johnny GUI.
@@ -115,6 +119,4 @@ It helped me understand the basic workflow involved in extracting a password has
 **Project:** Week 3 – Project Module 1  
 **Focus:** Password Cracking with John the Ripper
 
----
 
-*This project was conducted strictly for educational purposes using the authorised training file provided for the project.*
