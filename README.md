@@ -85,6 +85,7 @@ Here are some important things They cover:
 
 <img width="872" height="692" alt="image" src="https://github.com/user-attachments/assets/6e280ba7-ffc6-433c-a09e-3cd3c02ebcbe" />
 
+<img width="767" height="1020" alt="image" src="https://github.com/user-attachments/assets/621df840-dc9c-456b-95dd-b22a03d59074" />
 
 
 
