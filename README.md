@@ -81,6 +81,12 @@ Here are some important things They cover:
 
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/573d9a18-8d6a-486b-a094-fe76d0146493" />
 
+<img width="502" height="412" alt="image" src="https://github.com/user-attachments/assets/f00c7a01-a066-41f6-9e91-81b9b4e595a9" />
+
+
+
+
+
 
 ## Key Learning Outcomes
 
