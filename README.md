@@ -64,9 +64,7 @@ Used the recovered password to open the protected PDF file successfully.
 
 ## Screenshots and Evidence
 
-Screenshots documenting the practical implementation are available in the `Screenshots` folder.
-
-Here are some important things They cover:
+Here are Screenshots documenting the practical implementation and some important things they cover:
 
 - John the Ripper download and extraction.
 - Johnny installation and configuration.
